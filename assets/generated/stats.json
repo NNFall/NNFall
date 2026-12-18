@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "period": {
     "kind": "last12months",
-    "from": "2025-12-17",
-    "to": "2026-12-17"
+    "from": "2025-12-18",
+    "to": "2026-12-18"
   },
   "scope": {
     "account": "NNFall",
@@ -16,56 +16,56 @@
     "contributions": "public non-fork non-archived commit contributions",
     "privateContributionMetadataRequested": false
   },
-  "publicRepoCount": 39,
+  "publicRepoCount": 41,
   "stars": 0,
   "languages": [
     {
       "name": "Python",
-      "bytes": 5073302,
+      "bytes": 5078793,
       "color": "#3572a5",
-      "percent": 45.25
+      "percent": 44.92
     },
     {
       "name": "JavaScript",
       "bytes": 2522849,
       "color": "#f1e05a",
-      "percent": 22.5
+      "percent": 22.31
     },
     {
       "name": "TypeScript",
-      "bytes": 1675449,
+      "bytes": 1745164,
       "color": "#3178c6",
-      "percent": 14.94
+      "percent": 15.44
     },
     {
       "name": "Dart",
       "bytes": 800645,
       "color": "#00b4ab",
-      "percent": 7.14
+      "percent": 7.08
     },
     {
       "name": "CSS",
-      "bytes": 595978,
+      "bytes": 615176,
       "color": "#663399",
-      "percent": 5.32
+      "percent": 5.44
     },
     {
       "name": "C#",
       "bytes": 152037,
       "color": "#7355dd",
-      "percent": 1.36
+      "percent": 1.34
     },
     {
       "name": "HTML",
-      "bytes": 124351,
+      "bytes": 124804,
       "color": "#e34c26",
-      "percent": 1.11
+      "percent": 1.1
     },
     {
       "name": "Astro",
       "bytes": 102607,
       "color": "#ff5a03",
-      "percent": 0.92
+      "percent": 0.91
     },
     {
       "name": "PowerShell",
@@ -129,10 +129,10 @@
     }
   ],
   "publicCommitContributions": {
-    "count": 763,
+    "count": 766,
     "status": "partial",
     "repositoryCap": 100,
-    "repositoriesIncluded": 34,
+    "repositoriesIncluded": 36,
     "repositoryListCapped": false,
     "contributionDaysCapped": true
   }
