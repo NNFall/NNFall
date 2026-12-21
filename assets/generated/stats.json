@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "period": {
     "kind": "last12months",
-    "from": "2025-12-20",
-    "to": "2026-12-20"
+    "from": "2025-12-21",
+    "to": "2026-12-21"
   },
   "scope": {
     "account": "NNFall",
@@ -16,98 +16,104 @@
     "contributions": "public non-fork non-archived commit contributions",
     "privateContributionMetadataRequested": false
   },
-  "publicRepoCount": 41,
+  "publicRepoCount": 42,
   "stars": 0,
   "languages": [
     {
       "name": "Python",
-      "bytes": 5078793,
+      "bytes": 5414673,
       "color": "#3572a5",
-      "percent": 44.92
+      "percent": 43.98
     },
     {
       "name": "JavaScript",
       "bytes": 2522849,
       "color": "#f1e05a",
-      "percent": 22.31
+      "percent": 20.49
     },
     {
       "name": "TypeScript",
       "bytes": 1745164,
       "color": "#3178c6",
-      "percent": 15.44
+      "percent": 14.18
     },
     {
       "name": "Dart",
       "bytes": 800645,
       "color": "#00b4ab",
-      "percent": 7.08
+      "percent": 6.5
+    },
+    {
+      "name": "GDScript",
+      "bytes": 652412,
+      "color": "#355570",
+      "percent": 5.3
     },
     {
       "name": "CSS",
       "bytes": 615176,
       "color": "#663399",
-      "percent": 5.44
+      "percent": 5
     },
     {
       "name": "C#",
       "bytes": 152037,
       "color": "#7355dd",
-      "percent": 1.34
+      "percent": 1.24
     },
     {
       "name": "HTML",
       "bytes": 124804,
       "color": "#e34c26",
-      "percent": 1.1
+      "percent": 1.01
     },
     {
       "name": "Astro",
       "bytes": 102607,
       "color": "#ff5a03",
-      "percent": 0.91
+      "percent": 0.83
     },
     {
       "name": "PowerShell",
-      "bytes": 55971,
+      "bytes": 72641,
       "color": "#012456",
-      "percent": 0.5
+      "percent": 0.59
     },
     {
       "name": "C++",
       "bytes": 38624,
       "color": "#f34b7d",
-      "percent": 0.34
+      "percent": 0.31
     },
     {
       "name": "Kotlin",
       "bytes": 30124,
       "color": "#a97bff",
-      "percent": 0.27
+      "percent": 0.24
     },
     {
       "name": "CMake",
       "bytes": 20952,
       "color": "#da3434",
-      "percent": 0.19
+      "percent": 0.17
     },
     {
       "name": "Dockerfile",
       "bytes": 11530,
       "color": "#384d54",
-      "percent": 0.1
+      "percent": 0.09
     },
     {
       "name": "Swift",
       "bytes": 1800,
       "color": "#f05138",
-      "percent": 0.02
+      "percent": 0.01
     },
     {
       "name": "Shell",
       "bytes": 1766,
       "color": "#89e051",
-      "percent": 0.02
+      "percent": 0.01
     },
     {
       "name": "C",
@@ -129,10 +135,10 @@
     }
   ],
   "publicCommitContributions": {
-    "count": 766,
+    "count": 776,
     "status": "partial",
     "repositoryCap": 100,
-    "repositoriesIncluded": 36,
+    "repositoriesIncluded": 37,
     "repositoryListCapped": false,
     "contributionDaysCapped": true
   }
