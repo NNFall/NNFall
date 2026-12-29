@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "period": {
     "kind": "last12months",
-    "from": "2025-12-28",
-    "to": "2026-12-28"
+    "from": "2025-12-29",
+    "to": "2026-12-29"
   },
   "scope": {
     "account": "NNFall",
@@ -21,81 +21,81 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 5473586,
+      "bytes": 5585957,
       "color": "#3572a5",
-      "percent": 44.06
+      "percent": 43.22
     },
     {
       "name": "JavaScript",
       "bytes": 2522849,
       "color": "#f1e05a",
-      "percent": 20.31
+      "percent": 19.52
     },
     {
       "name": "TypeScript",
       "bytes": 1745164,
       "color": "#3178c6",
-      "percent": 14.05
+      "percent": 13.5
+    },
+    {
+      "name": "GDScript",
+      "bytes": 1089856,
+      "color": "#355570",
+      "percent": 8.43
     },
     {
       "name": "Dart",
       "bytes": 800645,
       "color": "#00b4ab",
-      "percent": 6.44
-    },
-    {
-      "name": "GDScript",
-      "bytes": 707088,
-      "color": "#355570",
-      "percent": 5.69
+      "percent": 6.19
     },
     {
       "name": "CSS",
       "bytes": 615176,
       "color": "#663399",
-      "percent": 4.95
+      "percent": 4.76
     },
     {
       "name": "C#",
       "bytes": 152037,
       "color": "#7355dd",
-      "percent": 1.22
+      "percent": 1.18
     },
     {
       "name": "HTML",
       "bytes": 124804,
       "color": "#e34c26",
-      "percent": 1
+      "percent": 0.97
     },
     {
       "name": "Astro",
       "bytes": 102607,
       "color": "#ff5a03",
-      "percent": 0.83
+      "percent": 0.79
     },
     {
       "name": "PowerShell",
-      "bytes": 72641,
+      "bytes": 77705,
       "color": "#012456",
-      "percent": 0.58
+      "percent": 0.6
     },
     {
       "name": "C++",
       "bytes": 38624,
       "color": "#f34b7d",
-      "percent": 0.31
+      "percent": 0.3
     },
     {
       "name": "Kotlin",
       "bytes": 30124,
       "color": "#a97bff",
-      "percent": 0.24
+      "percent": 0.23
     },
     {
       "name": "CMake",
       "bytes": 20952,
       "color": "#da3434",
-      "percent": 0.17
+      "percent": 0.16
     },
     {
       "name": "Dockerfile",
@@ -135,10 +135,10 @@
     }
   ],
   "publicCommitContributions": {
-    "count": 777,
+    "count": 791,
     "status": "partial",
     "repositoryCap": 100,
-    "repositoriesIncluded": 37,
+    "repositoriesIncluded": 39,
     "repositoryListCapped": false,
     "contributionDaysCapped": true
   }
